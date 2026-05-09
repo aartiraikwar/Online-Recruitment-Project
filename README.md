@@ -11,6 +11,7 @@ This project helps companies manage job recruitment processes online.
 - Add Job Details
 - View Available Jobs
 - Apply for Jobs
+  
 - Store Data in MySQL Database
 
 ## Technologies Used
@@ -27,3 +28,5 @@ Tables Used:
 - users
 - jobs
 - applications
+
+
