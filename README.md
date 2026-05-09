@@ -27,6 +27,3 @@ Tables Used:
 - users
 - jobs
 - applications
-
-## Developed By
-aartiraikwar
